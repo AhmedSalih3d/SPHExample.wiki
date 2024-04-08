@@ -39,3 +39,9 @@ For questions specifically related to SPHExample, users of SPHExample can seek s
 ## What about GPU support?
 
 Currently, the code is only written for threaded CPU applications. As the code evolves, some time in the future it will hopefully also be able to utilize the GPU for simulations.
+
+---
+
+[Home](wiki) | [GitHub Repository](https://github.com/YourUsername/YourRepository) | [Contact Us](mailto:36305327+AhmedSalih3d@users.noreply.github.com)
+
+© 2024 SPHExample | License: See License.md
