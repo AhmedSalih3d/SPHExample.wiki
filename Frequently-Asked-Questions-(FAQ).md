@@ -28,6 +28,8 @@ The prerequisites for using SPHExample include a basic understanding of fluid dy
 
 Contributions to SPHExample are welcome! If you have suggestions for new examples, improvements to existing code, or other resources that could benefit the community, please open an issue or pull request on the GitHub repository.
 
+If you like the package, a simple star on Github is also very much appreciated and a bit more motivating than it should be..
+
 ## Where can I find examples of SPH simulations?
 
 Examples of SPH simulations can be found within the SPHExample repository, in the `example` folder. These examples cover a range of topics and complexity levels, from basic demonstrations of SPH principles to more advanced applications. Each example includes source code and instructions for running the simulations.
